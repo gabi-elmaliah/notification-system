@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: notification-postgres
+    environment:
+      POSTGRES_DB: notification_db
+      POSTGRES_USER: gabby_elmaliah
+      POSTGRES_PASSWORD: 1QAZ2wsx=@
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
