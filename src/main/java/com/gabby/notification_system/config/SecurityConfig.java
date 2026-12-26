@@ -18,8 +18,7 @@ public class SecurityConfig {
             ApiKeyAuthenticationService authenticationService
     ) throws Exception {
 
-        var apiKeyFilter =
-                new ApiKeyAuthenticationFilter(authenticationService);
+        var apiKeyFilter = new ApiKeyAuthenticationFilter(authenticationService);
 
         http.csrf(csrf -> csrf.disable())
             .formLogin(form -> form.disable())

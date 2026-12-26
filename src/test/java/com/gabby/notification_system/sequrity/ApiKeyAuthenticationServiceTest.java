@@ -1,4 +1,4 @@
-package com.gabby.notification_system.sequurity;
+package com.gabby.notification_system.sequrity;
 
 import com.gabby.notification_system.entity.ApiKey;
 import com.gabby.notification_system.entity.Client;
@@ -16,7 +16,7 @@ import org.mockito.junit.jupiter.MockitoExtension;
 import org.springframework.security.authentication.BadCredentialsException;
 import org.springframework.security.authentication.CredentialsExpiredException;
 import org.springframework.security.authentication.DisabledException;
-import org.springframework.security.authentication.BadCredentialsException;
+
 import java.time.Instant;
 import java.util.Optional;
 import java.util.UUID;
