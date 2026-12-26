@@ -1,0 +1,8 @@
+package com.gabby.notification_system.exception;
+
+public class IdempotencyConflictException extends RuntimeException {
+
+    public IdempotencyConflictException(String message) {
+        super(message);
+    }
+}
