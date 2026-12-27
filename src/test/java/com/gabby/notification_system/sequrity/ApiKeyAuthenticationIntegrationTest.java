@@ -20,7 +20,7 @@ import static org.mockito.Mockito.when;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
-@WebMvcTest
+@WebMvcTest(ApiKeyAuthenticationIntegrationTest.TestController.class)
 @Import({SecurityConfig.class, ApiKeyAuthenticationIntegrationTest.TestController.class})
 class ApiKeyAuthenticationIntegrationTest {
 
