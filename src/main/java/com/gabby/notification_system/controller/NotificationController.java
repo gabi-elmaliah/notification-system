@@ -24,4 +24,4 @@ public class NotificationController {
         CreateNotificationResponseDto response = notificationService.createNotification(clientId, idempotencyKey, request);
         return ResponseEntity.accepted().body(response);
     }
-}}
+}
